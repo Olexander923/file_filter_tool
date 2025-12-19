@@ -1,0 +1,9 @@
+dev\shadrin\file_filter_tool\statistics\Statistics.class
+dev\shadrin\file_filter_tool\filter\DataFilter.class
+dev\shadrin\file_filter_tool\statistics\StatisticsCollector.class
+dev\shadrin\file_filter_tool\util\ArgumentParser.class
+dev\shadrin\file_filter_tool\util\FileManager.class
+dev\shadrin\file_filter_tool\RunApp.class
+dev\shadrin\file_filter_tool\statistics\StatisticsPrinter.class
+dev\shadrin\file_filter_tool\util\Validator.class
+dev\shadrin\file_filter_tool\filter\FilteredData.class

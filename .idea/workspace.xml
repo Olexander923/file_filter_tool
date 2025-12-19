@@ -5,24 +5,37 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f15e5696-f814-45f4-a453-e55733a7c7b3" name="Changes" comment="commit">
-      <change afterPath="$PROJECT_DIR$/.floats.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.integers.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.strings.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ArgumentParser.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/DataFilter.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/FilteredData.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Main.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/ReadFiles.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/Statistics.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StatisticsCollector.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/StatisticsPrinter.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/WriteFiles.class" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/floats.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/input1.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/input2.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/integers.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/strings.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/filter_app.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/RunApp.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/filter/DataFilter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/filter/FilteredData.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/Statistics.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/StatisticsCollector.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/StatisticsPrinter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/FileManager.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/Validator.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/ArgumentParserTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/DataFilterTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/FileManagerTest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/test/StatisticsCollectorTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/FilterApp.iml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ArgumentParser.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/ArgumentParser.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DataFilter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/FilteredData.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ReadFiles.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/Statistics.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/StatisticsCollector.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/StatisticsPrinter.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/WriteFiles.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/input1.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/input2.txt" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/launch instruction" beforeDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -39,6 +52,22 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Olexander923&quot;
+  }
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Olexander923/FilterApp.git&quot;,
+    &quot;accountId&quot;: &quot;424ae3dd-71d4-4465-959d-78b73fdabd27&quot;
+  }
+}</component>
+  <component name="GradleModuleStateConfig" initialized="true" />
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 8
 }</component>
@@ -51,23 +80,155 @@
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
     "Application.Main.executor": "Run",
+    "Application.RunApp.executor": "Run",
+    "JUnit.ArgumentParserTest.appendTrueTest.executor": "Debug",
+    "JUnit.ArgumentParserTest.combineAppendAndShortStats.executor": "Debug",
+    "JUnit.ArgumentParserTest.combineBothStats_ThrowException.executor": "Debug",
+    "JUnit.ArgumentParserTest.emptyListOfFilesThrowsException.executor": "Debug",
+    "JUnit.ArgumentParserTest.fullStatsTrue.executor": "Debug",
+    "JUnit.ArgumentParserTest.optionsInDifferentOrder.executor": "Debug",
+    "JUnit.ArgumentParserTest.outputPathWith_P_option.executor": "Debug",
+    "JUnit.ArgumentParserTest.outputWithoutArgumentThrowsException.executor": "Debug",
+    "JUnit.ArgumentParserTest.parseArgsSuccess.executor": "Debug",
+    "JUnit.ArgumentParserTest.prefixTest.executor": "Debug",
+    "JUnit.ArgumentParserTest.saveFilePathTest.executor": "Debug",
+    "JUnit.ArgumentParserTest.severalFilesTest.executor": "Debug",
+    "JUnit.ArgumentParserTest.shortStatsTrue.executor": "Debug",
+    "JUnit.DataFilterTest.doubleInsteadOfInteger.executor": "Debug",
+    "JUnit.DataFilterTest.executor": "Debug",
+    "JUnit.DataFilterTest.filterData_correctDistributionData.executor": "Debug",
+    "JUnit.DataFilterTest.filteredDataInvalidInputData.executor": "Debug",
+    "JUnit.DataFilterTest.filteredDataMixedData.executor": "Debug",
+    "JUnit.DataFilterTest.filteredDataOnlyNullStrings.executor": "Run",
+    "JUnit.DataFilterTest.filteredDataTooLongString.executor": "Debug",
+    "JUnit.DataFilterTest.filteredDataTooLongStrings.executor": "Debug",
+    "JUnit.DataFilterTest.filteredData_ExponentialDataMustBeDouble.executor": "Debug",
+    "JUnit.DataFilterTest.integerInsteadOfDouble.executor": "Debug",
+    "JUnit.DataFilterTest.isDoubleBigDigit.executor": "Debug",
+    "JUnit.DataFilterTest.isDoubleCorrectSimpleData.executor": "Debug",
+    "JUnit.DataFilterTest.isDoubleWithSymbol.executor": "Debug",
+    "JUnit.DataFilterTest.isDoubleWithWhitespace.executor": "Debug",
+    "JUnit.DataFilterTest.isDoubleZeroWithMinusSign.executor": "Debug",
+    "JUnit.DataFilterTest.isIntegerBigDigit.executor": "Debug",
+    "JUnit.DataFilterTest.isIntegerCorrectSimpleData.executor": "Debug",
+    "JUnit.DataFilterTest.isIntegerSuccess.executor": "Debug",
+    "JUnit.DataFilterTest.isIntegerTooBigDigit.executor": "Debug",
+    "JUnit.DataFilterTest.isIntegerWithSymbol.executor": "Debug",
+    "JUnit.DataFilterTest.isIntegerWithWhitespace.executor": "Debug",
+    "JUnit.DataFilterTest.isIntegerZeroWithMinusSign.executor": "Debug",
+    "JUnit.DataFilterTest.negativeDigit.executor": "Debug",
+    "JUnit.DataFilterTest.nullOrEmptyValue.executor": "Debug",
+    "JUnit.DataFilterTest.nullOrEmptyValueIsDouble.executor": "Debug",
+    "JUnit.FileManagerTest.executor": "Debug",
+    "JUnit.FileManagerTest.generateFileNamePathWithoutO.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateDoubleEmptyList.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateDoubleSuccessAllParameters.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateDoubleSuccessWithNegativeValues.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateDoubleWithNegativeValues.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateIntegerEmptyList.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateIntegerMinValue.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateIntegerSuccessAllParameters.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateIntegerWithNegativeValues.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateIntegerWithNullValue.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateStringEmptyList.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateStringEmptyString.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateStringSameStringsLength.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.calculateStringSuccessAllParameters.executor": "Debug",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "SONARLINT_PRECOMMIT_ANALYSIS": "true",
-    "git-widget-placeholder": "Merging master",
+    "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
+    "last_opened_file_path": "C:/Users/Сашок/Desktop/project-maven-master/file_filter_tool",
+    "node.js.detected.package.eslint": "true",
+    "node.js.detected.package.tslint": "true",
+    "node.js.selected.package.eslint": "(autodetect)",
+    "node.js.selected.package.tslint": "(autodetect)",
+    "nodejs_package_manager_path": "npm",
     "onboarding.tips.debug.path": "C:/Users/Сашок/FilterApp/src/Main.java",
-    "project.structure.last.edited": "Project",
+    "project.structure.last.edited": "Modules",
     "project.structure.proportion": "0.15",
     "project.structure.side.proportion": "0.2",
-    "settings.editor.selected.configurable": "reference.projectsettings.compiler.javacompiler"
+    "settings.editor.selected.configurable": "reference.projectsettings.compiler.javacompiler",
+    "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
   <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Users\Сашок\FilterApp\out\production\FilterApp\lunch" />
+    </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="C:\Users\Сашок\FilterApp\src\main\resources\raw" />
+      <recent name="C:\Users\Сашок\FilterApp\src\main\resources" />
+      <recent name="C:\Users\Сашок\FilterApp\src\main" />
       <recent name="C:\Users\Сашок\FilterApp\src" />
       <recent name="C:\Users\Сашок\FilterApp\src\files" />
     </key>
+    <key name="MoveClassesOrPackagesDialog.RECENTS_KEY">
+      <recent name="" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="FileManagerTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="filter_app" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="FileManagerTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FileManagerTest.generateFileNamePathWithoutO" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="filter_app" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="FileManagerTest" />
+      <option name="METHOD_NAME" value="generateFileNamePathWithoutO" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StatisticsCollectorTest.calculateStringEmptyList" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="filter_app" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="StatisticsCollectorTest" />
+      <option name="METHOD_NAME" value="calculateStringEmptyList" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StatisticsCollectorTest.calculateStringEmptyString" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="filter_app" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="StatisticsCollectorTest" />
+      <option name="METHOD_NAME" value="calculateStringEmptyString" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StatisticsCollectorTest.calculateStringSameStringsLength" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="filter_app" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="StatisticsCollectorTest" />
+      <option name="METHOD_NAME" value="calculateStringSameStringsLength" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.FileManagerTest" />
+        <item itemvalue="JUnit.FileManagerTest.generateFileNamePathWithoutO" />
+        <item itemvalue="JUnit.StatisticsCollectorTest.calculateStringSameStringsLength" />
+        <item itemvalue="JUnit.StatisticsCollectorTest.calculateStringEmptyString" />
+        <item itemvalue="JUnit.StatisticsCollectorTest.calculateStringEmptyList" />
+      </list>
+    </recent_temporary>
   </component>
   <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
   <component name="TaskManager">
@@ -77,6 +238,15 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1740748937115</updated>
+      <workItem from="1748766941390" duration="646000" />
+      <workItem from="1748767764226" duration="21000" />
+      <workItem from="1750753882507" duration="1146000" />
+      <workItem from="1750915463100" duration="1364000" />
+      <workItem from="1750919312953" duration="2214000" />
+      <workItem from="1751009026693" duration="603000" />
+      <workItem from="1751010764160" duration="1292000" />
+      <workItem from="1753691948775" duration="1191000" />
+      <workItem from="1755236130044" duration="206000" />
     </task>
     <task id="LOCAL-00001" summary="commit">
       <option name="closed" value="true" />
@@ -88,6 +258,9 @@
     </task>
     <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
   </component>
   <component name="Vcs.Log.Tabs.Properties">
     <option name="TAB_STATES">
@@ -104,15 +277,7 @@
     <MESSAGE value="commit" />
     <option name="LAST_COMMIT_MESSAGE" value="commit" />
   </component>
-  <component name="XDebuggerManager">
-    <breakpoint-manager>
-      <breakpoints>
-        <line-breakpoint enabled="true" type="java-line">
-          <url>file://$PROJECT_DIR$/src/Main.java</url>
-          <line>23</line>
-          <option name="timeStamp" value="1" />
-        </line-breakpoint>
-      </breakpoints>
-    </breakpoint-manager>
+  <component name="com.intellij.coverage.CoverageDataManagerImpl">
+    <SUITE FILE_PATH="coverage/FilterApp$DataFilterTest.ic" NAME="DataFilterTest Coverage Results" MODIFIED="1766053845040" SOURCE_PROVIDER="com.intellij.coverage.DefaultCoverageFileProvider" RUNNER="idea" COVERAGE_BY_TEST_ENABLED="false" COVERAGE_TRACING_ENABLED="false" />
   </component>
 </project>

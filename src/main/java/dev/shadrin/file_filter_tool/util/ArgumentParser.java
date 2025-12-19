@@ -1,4 +1,5 @@
-import java.io.File;
+package dev.shadrin.file_filter_tool.util;
+
 import java.util.ArrayList;
 import java.util.List;
 
@@ -11,19 +12,15 @@ public final class ArgumentParser {
     private boolean fullStats = false;// по умолчанию статистика не активна
 
     /**
-     * Парсит аргумент командной строки
-     * @param args Аргументы командной строки
-     * @throws IllegalArgumentException Если аргументы не корректны
+     * парсит аргумент командной строки
      */
     public void parseArgs(String[] args) throws IllegalArgumentException {
         inputFiles = new ArrayList<>();
         for (int i = 0; i < args.length; i++) {
             if(args[i].startsWith("-")) {
-                //// Обработка опций (-o, -p, -a и т.д.)
-
                 switch (args[i]) {
                     case "-o":
-                    case "output":
+                    case "--output":
                         if (i + 1 < args.length) {
                             outputPath = args[i + 1];// след.аргумент -путь для вывода
                             i++;//пропускаем след. аргумент, т.к. он уже обработан
@@ -34,7 +31,7 @@ public final class ArgumentParser {
                     case "-p":
                     case "--prefix":
                         if (i + 1 < args.length) {
-                            prefix = args[i + 1];// след.аргумент префикс
+                            prefix = args[i + 1];//след.аргумент префикс
                             i++;
                         } else {
                             throw new IllegalArgumentException("Не указан префикс после опции -p");
@@ -42,28 +39,27 @@ public final class ArgumentParser {
                         break;
                     case "-a":
                     case "--append":
-                        append = true; // вкл режим добавления
+                        append = true;
                         break;
                     case "-s":
                     case "--shortStats":
-                        shortStats = true; // вкл режим краткой статистики
+                        shortStats = true;
                         break;
                     case "-f":
                     case "--fullStats":
-                        fullStats = true; // вкл полную статистику
+                        fullStats = true;
                         break;
                     default:
-                        throw new IllegalArgumentException("Неизвестная опция :" + args[i]);
+                        throw new IllegalArgumentException("Неизвестная опция: " + args[i]);
                 }
             } else {
-                //извлекаем только имя файла(без пути)
-                String fileName = new File(args[i]).getName();
-                inputFiles.add(fileName);
-
+                inputFiles.add(args[i]);
             }
 
         }
-        //проверка, что указаны входные файлы
+        if (this.isFullStats() && this.isShortStats()) {
+            throw new IllegalArgumentException("Невозможно использовать обе опции '-s' и '-f' одновременно");
+        }
         if(inputFiles.isEmpty()) {
             throw new IllegalArgumentException("Не указаны входные файлы.");
         }
