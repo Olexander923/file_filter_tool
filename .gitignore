@@ -2,6 +2,7 @@
 out/
 !**/src/main/**/out/
 !**/src/test/**/out/
+/target
 
 ### Eclipse ###
 .apt_generated
@@ -9,7 +10,6 @@ out/
 .factorypath
 .project
 .settings
-.springBeans
 .sts4-cache
 bin/
 !**/src/main/**/bin/
@@ -28,8 +28,8 @@ bin/
 ### Mac OS ###
 .DS_Store
 # IDEA specific files
+*.iml
 .idea/
-FilterApp.iml/
 out/
 
 #Compiled class files
@@ -42,9 +42,6 @@ out/
 *.tmp
 *.bak
 
-*Data files
-src/floats.txt
-strings.txt
-integers.txt
+# Data files
 in1.txt
 in2.txt
