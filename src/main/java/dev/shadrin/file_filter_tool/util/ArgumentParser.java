@@ -5,19 +5,19 @@ import java.util.List;
 
 public final class ArgumentParser {
     private List<String> inputFiles = new ArrayList<>();
-    private String outputPath = ".";// по умолчанию текущая директория
+    private String outputPath = ".";//по умолчанию текущая директория
     private String prefix = "";//пустой префикс по умолчанию
     private boolean append = false;//по умолчанию режим перезаписи
     private boolean shortStats = false;// по умолчанию статистика не активна
     private boolean fullStats = false;// по умолчанию статистика не активна
 
     /**
-     * парсит аргумент командной строки
+     * парсит аргументы командной строки
      */
     public void parseArgs(String[] args) throws IllegalArgumentException {
         inputFiles = new ArrayList<>();
         for (int i = 0; i < args.length; i++) {
-            if(args[i].startsWith("-")) {
+            if (args[i].startsWith("-")) {
                 switch (args[i]) {
                     case "-o":
                     case "--output":
@@ -60,19 +60,32 @@ public final class ArgumentParser {
         if (this.isFullStats() && this.isShortStats()) {
             throw new IllegalArgumentException("Невозможно использовать обе опции '-s' и '-f' одновременно");
         }
-        if(inputFiles.isEmpty()) {
+        if (inputFiles.isEmpty()) {
             throw new IllegalArgumentException("Не указаны входные файлы.");
         }
     }
-    public List<String> getInputFiles() {return inputFiles;}
 
-    public String getOutputPath() {return outputPath;}
+    public List<String> getInputFiles() {
+        return inputFiles;
+    }
 
-    public String getPrefix() {return prefix;}
+    public String getOutputPath() {
+        return outputPath;
+    }
 
-    public boolean isAppend() {return append;}
+    public String getPrefix() {
+        return prefix;
+    }
 
-    public boolean isFullStats() {return fullStats;}
+    public boolean isAppend() {
+        return append;
+    }
 
-    public boolean isShortStats() {return shortStats;}
+    public boolean isFullStats() {
+        return fullStats;
+    }
+
+    public boolean isShortStats() {
+        return shortStats;
+    }
 }

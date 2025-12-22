@@ -3,7 +3,9 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
+import java.math.BigDecimal;
 import java.math.BigInteger;
+import java.math.RoundingMode;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -31,16 +33,16 @@ public class StatisticsCollectorTest {
                 "9999999999999999999999999999999999999999"
         );
         var result = statisticsCollector.calculateInteger(integers);
-        double expectedMin = new BigInteger("6983469235234758023682347").doubleValue();
-        double expectedMax = new BigInteger("9999999999999999999999999999999999999999").doubleValue();
-        double sum = new BigInteger("6983469235234758023682347")
-                .add(new BigInteger("9999999999999999999999999999999999999999")).doubleValue();
-        double average = sum / 2;
+        BigInteger expectedMin = new BigInteger("6983469235234758023682347");
+        BigInteger expectedMax = new BigInteger("9999999999999999999999999999999999999999");
+        BigInteger sum = new BigInteger("6983469235234758023682347")
+                .add(new BigInteger("9999999999999999999999999999999999999999"));
+        BigDecimal average = new BigDecimal(sum).divide(BigDecimal.valueOf(2),2,RoundingMode.HALF_UP);
         int count = 2;
-        assertEquals(expectedMin, result.getMin(), 0.1);
-        assertEquals(expectedMax, result.getMax(), 0.1);
-        assertEquals(sum, result.getSum(), 0.1);
-        assertEquals(average, result.getAverage(), 0.1);
+        assertEquals(expectedMin, result.getMin());
+        assertEquals(expectedMax, result.getMax());
+        assertEquals(sum, result.getSum());
+        assertEquals(average, result.getAverage());
         assertEquals(count, result.getCount());
     }
 
@@ -48,16 +50,16 @@ public class StatisticsCollectorTest {
     void calculateIntegerWithNegativeValues() {
         integers = List.of("-0", "-123");
         var result = statisticsCollector.calculateInteger(integers);
-        double expectedMin = new BigInteger("-123").doubleValue();
-        double expectedMax = new BigInteger("-0").doubleValue();
-        double sum = new BigInteger("-123")
-                .add(new BigInteger("-0")).doubleValue();
-        double average = sum / 2;
+        BigInteger expectedMin = new BigInteger("-123");
+        BigInteger expectedMax = new BigInteger("-0");
+        BigInteger sum = new BigInteger("-123")
+                .add(new BigInteger("-0"));
+        BigDecimal average = new BigDecimal(sum).divide(BigDecimal.valueOf(2),2,RoundingMode.HALF_UP);
         int count = 2;
-        assertEquals(expectedMin, result.getMin(), 0.1);
-        assertEquals(expectedMax, result.getMax(), 0.1);
-        assertEquals(sum, result.getSum(), 0.1);
-        assertEquals(average, result.getAverage(), 0.1);
+        assertEquals(expectedMin, result.getMin());
+        assertEquals(expectedMax, result.getMax());
+        assertEquals(sum, result.getSum());
+        assertEquals(average, result.getAverage());
         assertEquals(count, result.getCount());
     }
 
@@ -65,10 +67,10 @@ public class StatisticsCollectorTest {
     void calculateIntegerEmptyList() {
         integers = List.of();
         var result = statisticsCollector.calculateInteger(integers);
-        assertEquals(0, result.getMin(), 0.1);
-        assertEquals(0, result.getMax(), 0.1);
-        assertEquals(0, result.getSum(), 0.1);
-        assertEquals(0, result.getAverage(), 0.1);
+        assertEquals(BigInteger.ZERO, result.getMin());
+        assertEquals(BigInteger.ZERO, result.getMax());
+        assertEquals(BigInteger.ZERO, result.getSum());
+        assertEquals(BigDecimal.ZERO, result.getAverage());
         assertEquals(0, result.getCount());
     }
 

@@ -6,37 +6,39 @@ import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
 /**
- * фильтр для для классификации данных
+ * фильтр для сортировки данных по типам
  */
 public final class DataFilter {
     private boolean isInteger(String value) {
         if (value == null || value.isEmpty()) return false;
-            String regex = "^[+-]?\\d+$";
-            Pattern pattern = Pattern.compile(regex);
-            Matcher matcher = pattern.matcher(value);
-            return matcher.matches();
+        String regex = "^[+-]?\\d+$";
+        Pattern pattern = Pattern.compile(regex);
+        Matcher matcher = pattern.matcher(value);
+        return matcher.matches();
     }
+
     private boolean isDouble(String value) {
         if (value == null || value.isEmpty()) return false;
         try {
             Double.parseDouble(value);
             return true;
-        } catch(NumberFormatException e) {
+        } catch (NumberFormatException e) {
             return false;
         }
     }
+
     public FilteredData filterData(List<String> data) {
-        //передача данных именно как String,
+        //передача данных именно типов String,
         //потому что число, например 1234567890123456789, не вместит ни один примитив
         List<String> integers = new ArrayList<>();
         List<String> strings = new ArrayList<>();
         List<Double> doubles = new ArrayList<>();
 
-        for(String line : data) {
-            if(line == null || line.trim().isEmpty()) {
-                continue;// пропуская пустые строки
+        for (String line : data) {
+            if (line == null || line.trim().isEmpty()) {
+                continue;// пропускать пустые строки
             }
-            if(isInteger(line.trim())) {
+            if (isInteger(line.trim())) {
                 integers.add(line.trim());
             } else if (isDouble(line.trim())) {
                 doubles.add(Double.valueOf(line.trim()));
@@ -44,7 +46,7 @@ public final class DataFilter {
                 strings.add(line.trim());
             }
         }
-        return new FilteredData(integers, strings,doubles);
+        return new FilteredData(integers, strings, doubles);
     }
 }
 

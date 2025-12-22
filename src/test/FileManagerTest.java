@@ -9,6 +9,7 @@ import static org.mockito.Mockito.mock;
 public class FileManagerTest {
     private FileManager fileManager;
     private Validator validator;
+
     @BeforeEach
     void setUp() {
         validator = mock(Validator.class);
@@ -16,11 +17,38 @@ public class FileManagerTest {
     }
 
     @Test
-    void generateFileNamePathWithoutO() {
-       String outputPath = "out";
+    void generateFileNamePathWithOutput() {
+        String outputPath = "out";
         String prefix = "integers";
         String suffix = "txt";
-        String result = fileManager.generateFileName(outputPath,prefix,suffix);
-        assertEquals("out/integers.txt",result);
+        String result = fileManager.generateFileName(outputPath, prefix, suffix);
+        assertEquals("out/integers.txt", result);
+    }
+
+    @Test
+    void generateFileNamePathWithoutOutput() {
+        String outputPath = null;
+        String prefix = "integers";
+        String suffix = "txt";
+        String result = fileManager.generateFileName(outputPath, prefix, suffix);
+        assertEquals("integers.txt", result);
+    }
+
+    @Test
+    void generateFileNamePathWithPrefix() {
+        String outputPath = null;
+        String prefix = "result_integers";
+        String suffix = "txt";
+        String result = fileManager.generateFileName(outputPath, prefix, suffix);
+        assertEquals("result_integers.txt", result);
+    }
+
+    @Test
+    void generateFileNamePathWithoutPrefix() {
+        String outputPath = null;
+        String prefix = "integers";
+        String suffix = "txt";
+        String result = fileManager.generateFileName(outputPath, prefix, suffix);
+        assertEquals("integers.txt", result);
     }
 }

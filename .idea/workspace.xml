@@ -5,37 +5,22 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="f15e5696-f814-45f4-a453-e55733a7c7b3" name="Changes" comment="commit">
-      <change afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/filter_app.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pom.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/RunApp.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/filter/DataFilter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/filter/FilteredData.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/Statistics.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/StatisticsCollector.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/StatisticsPrinter.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/FileManager.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/Validator.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/ArgumentParserTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/DataFilterTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/FileManagerTest.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/test/StatisticsCollectorTest.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/DoubleStatistics.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/IntegerStatistics.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/StringStatistics.java" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/FilterApp.iml" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ArgumentParser.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/ArgumentParser.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/DataFilter.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/FilteredData.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Main.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ReadFiles.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Statistics.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/StatisticsCollector.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/StatisticsPrinter.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/WriteFiles.java" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/input1.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/input2.txt" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/launch instruction" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/RunApp.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/RunApp.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/filter/DataFilter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/filter/DataFilter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/Statistics.java" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/StatisticsCollector.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/StatisticsCollector.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/StatisticsPrinter.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/statistics/StatisticsPrinter.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/ArgumentParser.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/ArgumentParser.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/FileManager.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/FileManager.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/Validator.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/main/java/dev/shadrin/file_filter_tool/util/Validator.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/DataFilterTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/DataFilterTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/FileManagerTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/FileManagerTest.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/test/StatisticsCollectorTest.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/test/StatisticsCollectorTest.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -85,6 +70,7 @@
     "JUnit.ArgumentParserTest.combineAppendAndShortStats.executor": "Debug",
     "JUnit.ArgumentParserTest.combineBothStats_ThrowException.executor": "Debug",
     "JUnit.ArgumentParserTest.emptyListOfFilesThrowsException.executor": "Debug",
+    "JUnit.ArgumentParserTest.executor": "Debug",
     "JUnit.ArgumentParserTest.fullStatsTrue.executor": "Debug",
     "JUnit.ArgumentParserTest.optionsInDifferentOrder.executor": "Debug",
     "JUnit.ArgumentParserTest.outputPathWith_P_option.executor": "Debug",
@@ -120,7 +106,10 @@
     "JUnit.DataFilterTest.nullOrEmptyValue.executor": "Debug",
     "JUnit.DataFilterTest.nullOrEmptyValueIsDouble.executor": "Debug",
     "JUnit.FileManagerTest.executor": "Debug",
+    "JUnit.FileManagerTest.generateFileNamePathWithPrefix.executor": "Debug",
     "JUnit.FileManagerTest.generateFileNamePathWithoutO.executor": "Debug",
+    "JUnit.FileManagerTest.generateFileNamePathWithoutOutput.executor": "Debug",
+    "JUnit.FileManagerTest.generateFileNamePathWithoutPrefix.executor": "Debug",
     "JUnit.StatisticsCollectorTest.calculateDoubleEmptyList.executor": "Debug",
     "JUnit.StatisticsCollectorTest.calculateDoubleSuccessAllParameters.executor": "Debug",
     "JUnit.StatisticsCollectorTest.calculateDoubleSuccessWithNegativeValues.executor": "Debug",
@@ -134,6 +123,7 @@
     "JUnit.StatisticsCollectorTest.calculateStringEmptyString.executor": "Debug",
     "JUnit.StatisticsCollectorTest.calculateStringSameStringsLength.executor": "Debug",
     "JUnit.StatisticsCollectorTest.calculateStringSuccessAllParameters.executor": "Debug",
+    "JUnit.StatisticsCollectorTest.executor": "Run",
     "RunOnceActivity.OpenProjectViewOnStart": "true",
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
@@ -172,7 +162,7 @@
   </component>
   <component name="RunManager">
     <configuration name="FileManagerTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="filter_app" />
+      <module name="file_filter_tool" />
       <option name="PACKAGE_NAME" value="" />
       <option name="MAIN_CLASS_NAME" value="FileManagerTest" />
       <option name="TEST_OBJECT" value="class" />
@@ -180,41 +170,40 @@
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="FileManagerTest.generateFileNamePathWithoutO" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="filter_app" />
+    <configuration name="StatisticsCollectorTest" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="file_filter_tool" />
       <option name="PACKAGE_NAME" value="" />
-      <option name="MAIN_CLASS_NAME" value="FileManagerTest" />
-      <option name="METHOD_NAME" value="generateFileNamePathWithoutO" />
+      <option name="MAIN_CLASS_NAME" value="StatisticsCollectorTest" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StatisticsCollectorTest.calculateIntegerEmptyList" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="file_filter_tool" />
+      <option name="PACKAGE_NAME" value="" />
+      <option name="MAIN_CLASS_NAME" value="StatisticsCollectorTest" />
+      <option name="METHOD_NAME" value="calculateIntegerEmptyList" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StatisticsCollectorTest.calculateStringEmptyList" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="filter_app" />
+    <configuration name="StatisticsCollectorTest.calculateIntegerSuccessAllParameters" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="file_filter_tool" />
       <option name="PACKAGE_NAME" value="" />
       <option name="MAIN_CLASS_NAME" value="StatisticsCollectorTest" />
-      <option name="METHOD_NAME" value="calculateStringEmptyList" />
+      <option name="METHOD_NAME" value="calculateIntegerSuccessAllParameters" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
-    <configuration name="StatisticsCollectorTest.calculateStringEmptyString" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="filter_app" />
+    <configuration name="StatisticsCollectorTest.calculateIntegerWithNegativeValues" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="file_filter_tool" />
       <option name="PACKAGE_NAME" value="" />
       <option name="MAIN_CLASS_NAME" value="StatisticsCollectorTest" />
-      <option name="METHOD_NAME" value="calculateStringEmptyString" />
-      <option name="TEST_OBJECT" value="method" />
-      <method v="2">
-        <option name="Make" enabled="true" />
-      </method>
-    </configuration>
-    <configuration name="StatisticsCollectorTest.calculateStringSameStringsLength" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
-      <module name="filter_app" />
-      <option name="PACKAGE_NAME" value="" />
-      <option name="MAIN_CLASS_NAME" value="StatisticsCollectorTest" />
-      <option name="METHOD_NAME" value="calculateStringSameStringsLength" />
+      <option name="METHOD_NAME" value="calculateIntegerWithNegativeValues" />
       <option name="TEST_OBJECT" value="method" />
       <method v="2">
         <option name="Make" enabled="true" />
@@ -222,11 +211,11 @@
     </configuration>
     <recent_temporary>
       <list>
+        <item itemvalue="JUnit.StatisticsCollectorTest.calculateIntegerEmptyList" />
+        <item itemvalue="JUnit.StatisticsCollectorTest" />
+        <item itemvalue="JUnit.StatisticsCollectorTest.calculateIntegerWithNegativeValues" />
+        <item itemvalue="JUnit.StatisticsCollectorTest.calculateIntegerSuccessAllParameters" />
         <item itemvalue="JUnit.FileManagerTest" />
-        <item itemvalue="JUnit.FileManagerTest.generateFileNamePathWithoutO" />
-        <item itemvalue="JUnit.StatisticsCollectorTest.calculateStringSameStringsLength" />
-        <item itemvalue="JUnit.StatisticsCollectorTest.calculateStringEmptyString" />
-        <item itemvalue="JUnit.StatisticsCollectorTest.calculateStringEmptyList" />
       </list>
     </recent_temporary>
   </component>
